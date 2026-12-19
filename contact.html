@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Відгук | Майбутній міжнародний економіст</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* внутрішні стилі сторінки */
+
+</style>
+</head>
+<body>
+<a id="top" name="top"></a>
+<header>
+<h1>Шлях міжнародного економіста</h1>
+<nav><a href="index.html">Головна</a><a href="study.html">Чому економіст</a><a href="gallery.html">Галерея</a><a href="contact.html" class="on">Відгук</a></nav>
+</header>
+<main>
+
+<section class="block">
+<h2 id="form">Залиште відгук про сайт</h2>
+<form id="fb" action="#" method="post" name="feedback">
+<fieldset>
+<legend>Ваші дані</legend>
+<label for="nm">Ім'я:</label><br>
+<input type="text" id="nm" name="name" size="30" maxlength="50" placeholder="Як до Вас звертатися"><br><br>
+<label for="em">Електронна пошта:</label><br>
+<input type="email" id="em" name="email" size="30" placeholder="name@example.com">
+</fieldset>
+<fieldset>
+<legend>Оцінка</legend>
+<label><input type="radio" name="rate" value="good" checked> Сподобалось</label><br>
+<label><input type="radio" name="rate" value="ok"> Нормально</label><br>
+<label><input type="radio" name="rate" value="bad"> Можна краще</label><br><br>
+<label><input type="checkbox" name="topic1" value="design"> Дизайн</label>
+<label><input type="checkbox" name="topic2" value="content"> Зміст</label><br><br>
+<label for="src">Як Ви дізналися про сайт?</label><br>
+<select id="src" name="source"><option value="friends">Від друзів</option><option value="uni">В університеті</option><option value="net">В інтернеті</option></select>
+</fieldset>
+<fieldset>
+<legend>Повідомлення</legend>
+<textarea name="msg" cols="40" rows="5" placeholder="Ваш відгук"></textarea>
+</fieldset>
+<p><input type="submit" value="Надіслати відгук"> <input type="reset" value="Очистити поля"></p>
+</form>
+<p id="result" role="status"></p>
+</section>
+</main>
+<footer>
+<p>&copy; Линник Микита, 2026 &middot; Тел.: +380 00 000 00 00</p>
+<p><a href="https://github.com/Xakernss/LR19-21" target="_blank">GitHub</a> | <a href="index.html">Перехід на головну сторінку</a> | <a href="#top">Нагору</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
